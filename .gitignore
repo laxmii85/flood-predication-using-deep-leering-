@@ -1,0 +1,18 @@
+# dataset
+ETCI/train/
+ETCI/test/
+
+# environment
+flood_env/
+
+# outputs
+notebooks/preprocessing_outputs/
+notebooks/training_outputs/
+
+# python cache
+__pycache__/
+*.pyc
+
+# system
+.DS_Store
+
